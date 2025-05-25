@@ -1,29 +1,30 @@
-# Blood Demand Predictor using LSTM & ARIMA
 
-This project is developed as part of our final course project. It aims to forecast blood demand for blood banks using two time series models: **ARIMA** and **LSTM**.
+# Blood Demand Predictor – LSTM & ARIMA
 
-## 🧠 Why LSTM?
+Hi there! 👋 This project was created for our final course project, where we tackled the challenge of predicting blood demand for blood banks.
 
-While ARIMA serves as a baseline model, we chose **LSTM** as our primary predictor due to its ability to capture complex temporal patterns and consider multiple influential features:
+We explored both **ARIMA** and **LSTM** models for time series forecasting. While ARIMA gave us a solid baseline, we decided to go with **LSTM** as our main model because it can take more real-world factors into account.
 
-* Temperature
-* Special events
+### 💡 Why LSTM?
+
+Unlike traditional models, our LSTM-based predictor looks at a variety of important features, including:
+
+* Daily temperature
+* Public events
 * Day of the week
-* Weekend vs. Weekday
-* Season of the year
+* Whether it’s a weekend or not
+* The season of the year
 
-These contextual features help improve the accuracy of blood demand forecasting, which is critical for efficient inventory management in blood banks.
+This gives it a better understanding of the real patterns behind blood demand, helping blood banks plan ahead more effectively.
 
-## 🔧 Deployment & API
+### 🛠️ What We Built
 
-* We developed FastAPI endpoints for both training and inference.
-* The model is deployed and live on **Hugging Face Spaces**.
-* The trained LSTM model is also pushed to the **Hugging Face Model Hub** for easy reuse.
+* A FastAPI backend with endpoints for predictions
+* Deployed the app on **Hugging Face Spaces**
+* Published our trained model on the **Hugging Face Model Hub**
 
-## 🚀 Try It Out
+### 🚀 Try It Out
 
-You can interact with the model via our API on Hugging Face Spaces.
+👉 **Live App:** [Blood Demand Predictor](https://yohannes-07-blood-demand-prediction.hf.space/predict_all)
+👉 **Model on Hugging Face:** [LSTM Blood Demand Predictor](https://huggingface.co/yohannes-07/lstm-blood-demand-predictor)
 
----
-
-Let me know if you'd like to include links, screenshots, or more technical details like endpoint usage or data format.

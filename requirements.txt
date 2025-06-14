@@ -5,3 +5,5 @@ pandas
 tensorflow-cpu
 scikit-learn
 huggingface-hub
+SQLAlchemy
+psycopg2
